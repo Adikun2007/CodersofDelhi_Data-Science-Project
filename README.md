@@ -35,9 +35,9 @@
 #### Mimics real-world recommendation systems used in social platforms
 
 ### 🛠️ Tech Stack
-### Python (Core)
-### JSON Module
-### Data Structures (Lists, Dictionaries, Sets)
+#### Python (Core)
+#### JSON Module
+#### Data Structures (Lists, Dictionaries, Sets)
 
 ## ✨ Key Highlights
 #### Pure Python implementation (no external libraries)
